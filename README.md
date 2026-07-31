@@ -15,17 +15,16 @@ Non-english text processing with specialized libraries, non-space based tokeniza
 	1. Kanji to kana
 		1. Receive japanese sentence
 		2. Tokenize
-		3. Using two approaches: coded with a classic nlp library and received as output from a language model using prompt engineering
-			1. Determine pronunciation for each token
-			2. Get part of speech for each token
-			3. Detect unknown words
-		4. produce formatted output
+		3. Determine pronunciation for each token
+		4. Get part of speech for each token
+     	5. Get dictionary for for each token
+		6. Produce formatted output
 4. Design the web app
 	1. frontend
 		1. input
 		2. output
 		3. highlighting and formatting
-		4. copy button
+   		4. Toggleable display parameters
 	2. backend
 		1. processing requests
 		2. running nlp pipeline
