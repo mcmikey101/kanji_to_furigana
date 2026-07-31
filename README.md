@@ -110,3 +110,7 @@ Log structure: better to use something like json over free-form sentences
 
 Neat simple web app, works pretty fast, decently good quality of translation and analysis.
 
+# NOT DONE
+
+Logging and testing are super oversimplified, there is some of that present, but definitely not prod level
+
