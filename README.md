@@ -1,7 +1,7 @@
 
 # Goal:
 
-Create a web tool that either detects kanji and shows the correct reading, or converts kana into kanji, depending on the potential context
+Create a web tool that detects kanji (hieroglyphics) and shows the correct reading, dictionary form and part of speech. Also uses a translation model
 
 # Knowledge and tools:
 
