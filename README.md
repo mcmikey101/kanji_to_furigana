@@ -5,7 +5,7 @@ Create a web tool that detects kanji (hieroglyphics) and shows the correct readi
 
 # Knowledge and tools:
 
-Non-english text processing with specialized libraries, non-space based tokenization, web app development, logging
+Non-english text processing with specialized libraries, non-space based tokenization, translation model usage, web app development, logging
 
 # Plan
 
